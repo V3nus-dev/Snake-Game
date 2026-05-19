@@ -19,3 +19,5 @@ O objetivo foi praticar lógica de programação, manipulação de canvas e even
 - JavaScript
 - Canvas API
 
+Jogue na página:
+http://v3nus-dev.github.io/Snake-Game
